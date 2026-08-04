@@ -1,0 +1,654 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "slug": "whey-gold-isolate-ironform",
+      "name": "Whey Gold Isolate",
+      "brand": "IronForm",
+      "category": "Whey Protein",
+      "price": 6800,
+      "oldPrice": 7900,
+      "rating": 4.8,
+      "reviewCount": 214,
+      "stock": 18,
+      "flavors": [
+        "Vanilla",
+        "Chocolate",
+        "Cookies & Cream"
+      ],
+      "sizes": [
+        "1kg",
+        "2.2kg"
+      ],
+      "proteinPerServing": 27,
+      "badge": "Best Seller",
+      "images": [
+        "/products/whey.svg"
+      ],
+      "goal": "Build Muscle",
+      "benefits": "A fast-absorbing whey isolate built for lean muscle recovery after training. Low in lactose and sugar, so it sits well even on a cut.",
+      "ingredients": "Whey protein isolate, natural and artificial flavors, sunflower lecithin, sucralose. Manufactured in a facility that also processes soy and egg.",
+      "nutrition": "Per 30g serving: 120 kcal, 27g protein, 1g carbs, 0.5g fat, <1g sugar.",
+      "usage": "Mix 1 scoop (30g) with 200\u2013250ml water or milk. Take 1\u20132 servings daily, ideally post-workout.",
+      "warnings": "Contains milk. Not intended for children. Consult a physician before use if pregnant, nursing, or managing a medical condition.",
+      "reviews": [
+        {
+          "name": "Brian K.",
+          "county": "Nairobi",
+          "rating": 5,
+          "text": "Mixes clean, no clumping, and my recovery time has noticeably improved.",
+          "date": "2026-06-02"
+        },
+        {
+          "name": "Alice N.",
+          "county": "Kiambu",
+          "rating": 5,
+          "text": "Best whey I've used in Kenya so far, tastes great without being too sweet.",
+          "date": "2026-05-18"
+        },
+        {
+          "name": "Kevin O.",
+          "county": "Mombasa",
+          "rating": 4,
+          "text": "Good product, delivery to Mombasa took two days as promised.",
+          "date": "2026-04-27"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "slug": "creatine-monohydrate-purelab",
+      "name": "Creatine Monohydrate",
+      "brand": "PureLab",
+      "category": "Creatine",
+      "price": 2450,
+      "oldPrice": null,
+      "rating": 4.9,
+      "reviewCount": 341,
+      "stock": 32,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "300g",
+        "500g"
+      ],
+      "proteinPerServing": null,
+      "badge": "Best Seller",
+      "images": [
+        "/products/creatine.svg"
+      ],
+      "goal": "Train Harder",
+      "benefits": "Micronized creatine monohydrate for strength, power output, and muscle fullness. The most researched supplement in sports nutrition.",
+      "ingredients": "100% micronized creatine monohydrate. No fillers, no additives.",
+      "nutrition": "Per 5g serving: 5g creatine monohydrate, 0 calories, 0 sugar.",
+      "usage": "Take 5g daily with water. Timing doesn't matter \u2014 consistency does. No loading phase required.",
+      "warnings": "Stay adequately hydrated while supplementing. Consult a physician if you have kidney concerns.",
+      "reviews": [
+        {
+          "name": "Faith W.",
+          "county": "Kisumu",
+          "rating": 5,
+          "text": "Unflavored and dissolves easily, no bloating like other brands I've tried.",
+          "date": "2026-06-10"
+        },
+        {
+          "name": "Dennis M.",
+          "county": "Uasin Gishu",
+          "rating": 5,
+          "text": "Third tub I'm buying, strength gains have been consistent.",
+          "date": "2026-05-02"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "slug": "pre-ignite-pump-voltage",
+      "name": "Pre-Ignite Pump",
+      "brand": "Voltage",
+      "category": "Pre Workout",
+      "price": 4200,
+      "oldPrice": 4900,
+      "rating": 4.6,
+      "reviewCount": 128,
+      "stock": 9,
+      "flavors": [
+        "Blue Blast",
+        "Watermelon"
+      ],
+      "sizes": [
+        "300g"
+      ],
+      "proteinPerServing": null,
+      "badge": "New",
+      "images": [
+        "/products/preworkout.svg"
+      ],
+      "goal": "Train Harder",
+      "benefits": "A balanced pre-workout with caffeine, citrulline, and beta-alanine for energy, pumps, and endurance without a hard crash.",
+      "ingredients": "Citrulline malate, beta-alanine, caffeine anhydrous (200mg/serving), L-theanine, natural flavors, sucralose.",
+      "nutrition": "Per 1 scoop (10g): 10 kcal, 200mg caffeine, 0g sugar.",
+      "usage": "Mix 1 scoop with 250ml water, 20\u201330 minutes before training. Do not exceed 1 serving in 6 hours.",
+      "warnings": "High caffeine content. Not recommended for those sensitive to stimulants, pregnant or nursing women, or people with heart conditions.",
+      "reviews": [
+        {
+          "name": "Peter M.",
+          "county": "Nairobi",
+          "rating": 5,
+          "text": "Strong but clean energy, no jitters, tingling is mild.",
+          "date": "2026-06-15"
+        },
+        {
+          "name": "Sarah K.",
+          "county": "Nakuru",
+          "rating": 4,
+          "text": "Great pump, wish there was a fruit punch flavor.",
+          "date": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "slug": "mass-builder-xl-ironform",
+      "name": "Mass Builder XL",
+      "brand": "IronForm",
+      "category": "Mass Gainers",
+      "price": 7900,
+      "oldPrice": null,
+      "rating": 4.5,
+      "reviewCount": 96,
+      "stock": 12,
+      "flavors": [
+        "Chocolate",
+        "Banana"
+      ],
+      "sizes": [
+        "3kg",
+        "5kg"
+      ],
+      "proteinPerServing": 50,
+      "badge": null,
+      "images": [
+        "/products/gainer.svg"
+      ],
+      "goal": "Build Muscle",
+      "benefits": "A calorie-dense blend of protein, complex carbs, and healthy fats for hard gainers looking to build size.",
+      "ingredients": "Whey concentrate, maltodextrin, oat flour, MCT oil, vitamin and mineral blend, natural flavors.",
+      "nutrition": "Per 150g serving: 650 kcal, 50g protein, 90g carbs, 10g fat.",
+      "usage": "Mix 2 scoops with 400\u2013500ml milk or water. Use between meals to hit daily calorie targets.",
+      "warnings": "Contains milk and oats. Not suitable for those on a calorie-restricted diet.",
+      "reviews": [
+        {
+          "name": "Josephat N.",
+          "county": "Machakos",
+          "rating": 4,
+          "text": "Put on 3kg in six weeks combined with proper training and eating.",
+          "date": "2026-05-20"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "slug": "bcaa-recovery-purelab",
+      "name": "BCAA 2:1:1 Recovery",
+      "brand": "PureLab",
+      "category": "BCAA",
+      "price": 3100,
+      "oldPrice": null,
+      "rating": 4.7,
+      "reviewCount": 87,
+      "stock": 21,
+      "flavors": [
+        "Mango",
+        "Lemon Lime"
+      ],
+      "sizes": [
+        "400g"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/bcaa.svg"
+      ],
+      "goal": "Recover Faster",
+      "benefits": "Branched-chain amino acids in the researched 2:1:1 ratio to reduce muscle soreness and support recovery between sessions.",
+      "ingredients": "L-Leucine, L-Isoleucine, L-Valine, citric acid, natural flavors, stevia leaf extract.",
+      "nutrition": "Per 7g serving: 5g BCAAs, 0g sugar, 5 kcal.",
+      "usage": "Mix 1 scoop with 300ml water, sip during or after training.",
+      "warnings": "Consult a physician before use if you have a pre-existing medical condition.",
+      "reviews": [
+        {
+          "name": "Wanjiru T.",
+          "county": "Nairobi",
+          "rating": 5,
+          "text": "Noticeably less sore the day after leg day. Mango flavor is great.",
+          "date": "2026-06-08"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "slug": "omega-3-fish-oil-vitacore",
+      "name": "Omega-3 Fish Oil",
+      "brand": "VitaCore",
+      "category": "Fish Oil",
+      "price": 1950,
+      "oldPrice": 2300,
+      "rating": 4.8,
+      "reviewCount": 152,
+      "stock": 40,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "90 caps",
+        "180 caps"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/fishoil.svg"
+      ],
+      "goal": "Everyday Health",
+      "benefits": "High-strength EPA and DHA to support joint, heart, and brain health, especially useful alongside intense training loads.",
+      "ingredients": "Fish oil concentrate (EPA 400mg, DHA 300mg per capsule), gelatin softgel, glycerin.",
+      "nutrition": "Per 2 capsules: 700mg combined EPA/DHA.",
+      "usage": "Take 2 capsules daily with a meal.",
+      "warnings": "Contains fish. Consult a physician if on blood-thinning medication.",
+      "reviews": [
+        {
+          "name": "Grace A.",
+          "county": "Kilifi",
+          "rating": 5,
+          "text": "No fishy aftertaste, easy to swallow, good price for the dosage.",
+          "date": "2026-05-30"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "slug": "daily-multivitamin-vitacore",
+      "name": "Daily Multivitamin",
+      "brand": "VitaCore",
+      "category": "Vitamins",
+      "price": 1500,
+      "oldPrice": null,
+      "rating": 4.6,
+      "reviewCount": 203,
+      "stock": 55,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "60 caps"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/multivitamin.svg"
+      ],
+      "goal": "Everyday Health",
+      "benefits": "A complete daily multivitamin covering essential vitamins and minerals often missed in a busy training schedule.",
+      "ingredients": "Vitamins A, C, D3, E, B-complex, zinc, magnesium, selenium.",
+      "nutrition": "Per capsule: 100%+ NRV of listed vitamins and minerals.",
+      "usage": "Take 1 capsule daily with food.",
+      "warnings": "Keep out of reach of children. Do not exceed stated dose.",
+      "reviews": [
+        {
+          "name": "Mercy J.",
+          "county": "Nyeri",
+          "rating": 4,
+          "text": "Simple and effective, no upset stomach even on an empty stomach.",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "slug": "electro-hydrate-voltage",
+      "name": "Electro Hydrate",
+      "brand": "Voltage",
+      "category": "Electrolytes",
+      "price": 1800,
+      "oldPrice": null,
+      "rating": 4.7,
+      "reviewCount": 64,
+      "stock": 3,
+      "flavors": [
+        "Citrus",
+        "Berry"
+      ],
+      "sizes": [
+        "20 sachets"
+      ],
+      "proteinPerServing": null,
+      "badge": "Low Stock",
+      "images": [
+        "/products/electrolytes.svg"
+      ],
+      "goal": "Recover Faster",
+      "benefits": "A fast rehydration mix with sodium, potassium, and magnesium \u2014 built for Kenyan heat and long training sessions.",
+      "ingredients": "Sodium citrate, potassium chloride, magnesium citrate, citric acid, natural flavors, stevia.",
+      "nutrition": "Per sachet: 400mg sodium, 200mg potassium, 60mg magnesium, 5 kcal.",
+      "usage": "Dissolve 1 sachet in 500ml water. Use during or after training, or in hot weather.",
+      "warnings": "Consult a physician if on a sodium-restricted diet.",
+      "reviews": [
+        {
+          "name": "Collins R.",
+          "county": "Kajiado",
+          "rating": 5,
+          "text": "Lifesaver for outdoor training in this heat, citrus flavor is not too sweet.",
+          "date": "2026-06-11"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "slug": "lean-burn-thermogenic-shredlab",
+      "name": "Lean Burn Thermogenic",
+      "brand": "ShredLab",
+      "category": "Weight Loss",
+      "price": 3600,
+      "oldPrice": 4100,
+      "rating": 4.3,
+      "reviewCount": 71,
+      "stock": 15,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "60 caps"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/thermogenic.svg"
+      ],
+      "goal": "Lose Fat",
+      "benefits": "A thermogenic blend to support metabolism and energy during a calorie deficit. Best paired with a structured diet and training plan.",
+      "ingredients": "Green tea extract, caffeine anhydrous, L-carnitine, cayenne pepper extract, chromium picolinate.",
+      "nutrition": "Per 2 capsules: 180mg caffeine, 200mg L-carnitine.",
+      "usage": "Take 2 capsules in the morning with food. Avoid taking after 3pm.",
+      "warnings": "Contains caffeine. Not for use by pregnant or nursing women, or those sensitive to stimulants.",
+      "reviews": [
+        {
+          "name": "Ann M.",
+          "county": "Nairobi",
+          "rating": 4,
+          "text": "Helped with energy during my cut, no crazy jitters.",
+          "date": "2026-05-14"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "slug": "t-drive-support-shredlab",
+      "name": "T-Drive Support",
+      "brand": "ShredLab",
+      "category": "Testosterone Support",
+      "price": 4400,
+      "oldPrice": null,
+      "rating": 4.4,
+      "reviewCount": 58,
+      "stock": 11,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "90 caps"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/testo.svg"
+      ],
+      "goal": "Build Muscle",
+      "benefits": "A natural test-support formula with fenugreek, zinc, and vitamin D3 to support healthy hormone levels for men in serious training.",
+      "ingredients": "Fenugreek seed extract, zinc citrate, vitamin D3, magnesium, boron.",
+      "nutrition": "Per 3 capsules: 500mg fenugreek extract, 15mg zinc, 50mcg vitamin D3.",
+      "usage": "Take 3 capsules daily with food, consistently for at least 8 weeks for best results.",
+      "warnings": "For adult men only. Consult a physician before use, particularly if on other medication.",
+      "reviews": [
+        {
+          "name": "Michael O.",
+          "county": "Meru",
+          "rating": 4,
+          "text": "Noticed better energy and recovery about a month in.",
+          "date": "2026-05-25"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "slug": "her-iron-folate-vitacore",
+      "name": "Her Iron & Folate",
+      "brand": "VitaCore",
+      "category": "Women's Health",
+      "price": 1700,
+      "oldPrice": null,
+      "rating": 4.9,
+      "reviewCount": 112,
+      "stock": 26,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "60 caps"
+      ],
+      "proteinPerServing": null,
+      "badge": "New",
+      "images": [
+        "/products/womens-health.svg"
+      ],
+      "goal": "Everyday Health",
+      "benefits": "Iron and folate formulated to support energy levels and everyday wellbeing for active women.",
+      "ingredients": "Ferrous bisglycinate, folic acid, vitamin C, vitamin B12.",
+      "nutrition": "Per capsule: 18mg iron, 400mcg folate, 60mg vitamin C.",
+      "usage": "Take 1 capsule daily with food, ideally with a source of vitamin C.",
+      "warnings": "Consult a physician before use if pregnant or nursing. Keep out of reach of children.",
+      "reviews": [
+        {
+          "name": "Purity N.",
+          "county": "Nairobi",
+          "rating": 5,
+          "text": "Gentle on my stomach, unlike other iron supplements I've tried before.",
+          "date": "2026-06-05"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "slug": "protein-bar-box-ironform",
+      "name": "Protein Bar Box (12)",
+      "brand": "IronForm",
+      "category": "Protein Bars",
+      "price": 2900,
+      "oldPrice": null,
+      "rating": 4.5,
+      "reviewCount": 45,
+      "stock": 30,
+      "flavors": [
+        "Peanut Butter",
+        "Chocolate Chip"
+      ],
+      "sizes": [
+        "12 bars"
+      ],
+      "proteinPerServing": 20,
+      "badge": null,
+      "images": [
+        "/products/bars.svg"
+      ],
+      "goal": "Build Muscle",
+      "benefits": "Convenient 20g protein bars for on-the-go fuel between meals or after training.",
+      "ingredients": "Whey protein blend, oats, peanut butter, dark chocolate, natural sweeteners.",
+      "nutrition": "Per bar: 220 kcal, 20g protein, 18g carbs, 8g sugar alcohol, 8g fat.",
+      "usage": "Enjoy 1 bar as a snack or post-workout, up to 2 per day.",
+      "warnings": "Contains milk, peanuts, and soy. May contain traces of tree nuts.",
+      "reviews": [
+        {
+          "name": "Timothy K.",
+          "county": "Kericho",
+          "rating": 5,
+          "text": "Actually tastes good and doesn't fall apart in my gym bag.",
+          "date": "2026-05-29"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "slug": "joint-flex-support-vitacore",
+      "name": "Joint Flex Support",
+      "brand": "VitaCore",
+      "category": "Joint Support",
+      "price": 2600,
+      "oldPrice": null,
+      "rating": 4.6,
+      "reviewCount": 39,
+      "stock": 17,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "90 caps"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/joint.svg"
+      ],
+      "goal": "Recover Faster",
+      "benefits": "Glucosamine and chondroitin blend to support joint comfort and mobility for athletes under heavy training loads.",
+      "ingredients": "Glucosamine sulfate, chondroitin sulfate, MSM, turmeric extract.",
+      "nutrition": "Per 3 capsules: 1500mg glucosamine, 1200mg chondroitin.",
+      "usage": "Take 3 capsules daily with food. Allow 4\u20136 weeks of consistent use for full effect.",
+      "warnings": "Contains shellfish (glucosamine source). Consult a physician if on blood thinners.",
+      "reviews": [
+        {
+          "name": "Samuel G.",
+          "county": "Nakuru",
+          "rating": 4,
+          "text": "Knees feel noticeably better on heavy squat days.",
+          "date": "2026-04-30"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "slug": "lean-meal-replacement-purelab",
+      "name": "Lean Meal Replacement",
+      "brand": "PureLab",
+      "category": "Meal Replacements",
+      "price": 3400,
+      "oldPrice": null,
+      "rating": 4.4,
+      "reviewCount": 52,
+      "stock": 22,
+      "flavors": [
+        "Chocolate",
+        "Vanilla"
+      ],
+      "sizes": [
+        "1kg"
+      ],
+      "proteinPerServing": 30,
+      "badge": null,
+      "images": [
+        "/products/meal-replacement.svg"
+      ],
+      "goal": "Lose Fat",
+      "benefits": "A balanced, portion-controlled shake with protein, fiber, and micronutrients for a convenient meal replacement on busy days.",
+      "ingredients": "Whey and pea protein blend, oat fiber, MCT powder, vitamin and mineral blend, natural flavors.",
+      "nutrition": "Per 50g serving: 220 kcal, 30g protein, 15g carbs, 6g fiber, 5g fat.",
+      "usage": "Mix 1 scoop with 300ml water or milk to replace 1 meal per day.",
+      "warnings": "Not intended to replace more than one meal per day without professional guidance.",
+      "reviews": [
+        {
+          "name": "Lucy W.",
+          "county": "Nairobi",
+          "rating": 4,
+          "text": "Keeps me full till my next meal, chocolate flavor is solid.",
+          "date": "2026-05-10"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "slug": "eaa-complete-purelab",
+      "name": "EAA Complete",
+      "brand": "PureLab",
+      "category": "EAAs",
+      "price": 3300,
+      "oldPrice": null,
+      "rating": 4.7,
+      "reviewCount": 41,
+      "stock": 19,
+      "flavors": [
+        "Watermelon",
+        "Lemon"
+      ],
+      "sizes": [
+        "350g"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/eaa.svg"
+      ],
+      "goal": "Recover Faster",
+      "benefits": "All nine essential amino acids in one formula, useful for fasted training or as a lighter alternative to whey between meals.",
+      "ingredients": "L-Leucine, L-Isoleucine, L-Valine, L-Lysine, L-Threonine, L-Phenylalanine, L-Methionine, L-Histidine, L-Tryptophan, natural flavors.",
+      "nutrition": "Per 12g serving: 12g essential amino acids, 0g sugar.",
+      "usage": "Mix 1 scoop with 350ml water, sip before, during, or after training.",
+      "warnings": "Consult a physician before use if pregnant, nursing, or managing a medical condition.",
+      "reviews": [
+        {
+          "name": "Victor N.",
+          "county": "Nairobi",
+          "rating": 5,
+          "text": "Good for fasted morning sessions, watermelon flavor is refreshing.",
+          "date": "2026-06-03"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "slug": "shaker-bottle-750ml",
+      "name": "Shaker Bottle 750ml",
+      "brand": "NguvuKE",
+      "category": "Shakers & Accessories",
+      "price": 900,
+      "oldPrice": 1100,
+      "rating": 4.8,
+      "reviewCount": 176,
+      "stock": 60,
+      "flavors": [
+        "Unflavored"
+      ],
+      "sizes": [
+        "750ml"
+      ],
+      "proteinPerServing": null,
+      "badge": null,
+      "images": [
+        "/products/shaker.svg"
+      ],
+      "goal": "Everyday Health",
+      "benefits": "A leak-proof 750ml shaker with a stainless steel mixing ball for smooth, lump-free shakes on the go.",
+      "ingredients": "BPA-free plastic, stainless steel mixing ball.",
+      "nutrition": "N/A",
+      "usage": "Add liquid first, then powder, then shake for 15\u201320 seconds.",
+      "warnings": "Hand wash recommended. Not microwave safe.",
+      "reviews": [
+        {
+          "name": "Diana C.",
+          "county": "Nairobi",
+          "rating": 5,
+          "text": "Genuinely doesn't leak in my gym bag, great value.",
+          "date": "2026-06-09"
+        }
+      ]
+    }
+  ],
+  "orders": []
+}

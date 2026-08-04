@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0E0D"/>
+  <rect width="1200" height="630" fill="url(#g)" opacity="0.9"/>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E0D"/>
+      <stop offset="100%" stop-color="#064E36"/>
+    </linearGradient>
+  </defs>
+  <text x="80" y="300" font-family="Arial, sans-serif" font-size="88" font-weight="800" fill="#ffffff">NguvuKE</text>
+  <text x="80" y="360" font-family="Arial, sans-serif" font-size="30" fill="#34D399">Fuel your nguvu.</text>
+  <text x="80" y="560" font-family="monospace" font-size="20" fill="#ffffff" fill-opacity="0.5">Genuine supplements for Kenyan athletes</text>
+</svg>
